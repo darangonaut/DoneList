@@ -1,8 +1,11 @@
 # DoneList 🚀
 
+> **This is the original React + Firebase version of DoneList and is no longer developed.**
+> The current app is a rewrite in Laravel, live at **[donelist.markuska.cz](https://donelist.markuska.cz)**.
+
 **DoneList** is a minimalist Progressive Web App (PWA) crafted with a strict Apple-inspired aesthetic. It's not just a log—it's a psychological tool designed to help you overcome "achievement amnesia" and build lasting discipline through the celebration of daily victories.
 
-👉 **Live Demo:** [https://donelist-8b4e7.firebaseapp.com](https://donelist-8b4e7.firebaseapp.com)
+👉 **Demo of this original version:** [https://donelist-8b4e7.firebaseapp.com](https://donelist-8b4e7.firebaseapp.com)
 
 ![UI Style](https://img.shields.io/badge/UI-Apple%20Style-F2F2F7?style=for-the-badge&logo=apple)
 ![Firebase](https://img.shields.io/badge/Backend-Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=white)
